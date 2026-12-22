@@ -1,0 +1,21 @@
+{
+  "model_loaded": true,
+  "model_type": "IsolationForest",
+  "training_samples": 900,
+  "contamination": 0.08,
+  "n_estimators": 150,
+  "feature_names": [
+    "amount_btc",
+    "fee_satoshis",
+    "fee_rate_sat_vb",
+    "vsize",
+    "input_count",
+    "output_count",
+    "io_ratio",
+    "tx_age_seconds",
+    "address_tx_count"
+  ],
+  "trained_at": "2026-12-18T04:09:50.283244+00:00",
+  "dataset_source": "Benchmark dataset (bitcoin_tx_benchmark.csv)",
+  "minimum_samples_required": 30
+}

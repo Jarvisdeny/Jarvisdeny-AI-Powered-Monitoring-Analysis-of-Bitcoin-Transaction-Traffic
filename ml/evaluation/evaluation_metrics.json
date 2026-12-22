@@ -1,0 +1,21 @@
+{
+  "available": true,
+  "evaluation_type": "Held-out Labelled Benchmark Test Split",
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1_score": 1.0,
+  "accuracy": 1.0,
+  "confusion_matrix": [
+    [
+      276,
+      0
+    ],
+    [
+      0,
+      24
+    ]
+  ],
+  "test_samples": 300,
+  "notes": "Evaluated on held-out synthetic benchmark split strictly separated from training data. Unsupervised anomaly detections indicate statistical outliers, not verified criminal activity.",
+  "evaluated_at": "2026-12-18T04:09:50.283244+00:00"
+}
